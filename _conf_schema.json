@@ -1,0 +1,12 @@
+{
+    "pre_reply_emoji_code": {
+        "description": "用于清除系统自带预回应表情：留空=不清除，填写表情代码=仅清除此代码，填写 all/ALL/All=清空该消息全部表情",
+        "type": "string",
+        "default": ""
+    },
+    "finish_emoji": {
+        "description": "模型结束输出时添加的表情代码，例如 OK；留空表示不贴结束表情",
+        "type": "string",
+        "default": "OK"
+    }
+}

@@ -1,0 +1,6 @@
+name: astrbot_plugin_lark_reply_status_reaction_marker
+desc: 独立的 AstrBot 飞书回复状态表情标记插件，仅在回复结束时清理预回应表情并贴结束表情
+author: local
+version: 0.3.6
+repo: local
+display_name: 飞书回复状态表情标记
